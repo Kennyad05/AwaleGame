@@ -1,7 +1,7 @@
 # Awalé Game Server — User Manual
 
 **4IF — Network Programming — TP 2/3/4**
-**Authors:** _[your names here]_
+**Authors: Adam Kenny, Phillip Gershovich**
 
 A client/server application in C for playing Awalé over the network. Players
 connect with a username, challenge each other, and play games whose rules are
